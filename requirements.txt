@@ -1,0 +1,21 @@
+# ForensicAnalyzer – Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core GUI ─────────────────────────────────────────────────────────────────
+PyQt6>=6.4.0
+
+# ── Image Analysis ───────────────────────────────────────────────────────────
+Pillow>=9.0.0
+exifread>=3.0.0
+
+# ── Malware / PE Analysis ────────────────────────────────────────────────────
+pefile>=2023.2.7
+
+# ── Optional: YARA scanning ─────────────────────────────────────────────────
+# yara-python>=4.3.0   # Uncomment if needed
+
+# ── Optional: PDF reports ────────────────────────────────────────────────────
+# weasyprint>=60.0     # Uncomment for PDF export
+
+# ── Optional: PCAP analysis ──────────────────────────────────────────────────
+# pyshark>=0.6         # Uncomment for deep PCAP parsing (needs Wireshark/tshark)

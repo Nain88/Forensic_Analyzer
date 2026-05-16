@@ -1,0 +1,23 @@
+=== PRIVATE NOTES - DO NOT SHARE ===
+Date: 2026-04-28
+
+Credentials collected from keylogger:
+  - ahmed.raza@company.com : Summer2026!
+  - admin@company.com : C0mp@nyAdm1n
+  - finance@company.com : Finance#2026
+
+Server access:
+  - IP: 192.168.100.200
+  - Port: 4444
+  - Password: r00t@ccess
+
+Files copied to USB:
+  - Q1_Financial_Report.xlsx (3.2 MB)
+  - Employee_Salaries_2026.xlsx (1.1 MB)  
+  - Client_Database_Export.csv (8.7 MB)
+
+Upload schedule:
+  - Every night at 03:00 via beacon
+  - Fallback: mega.nz/file/abc123
+
+Remember: delete this file after job done
